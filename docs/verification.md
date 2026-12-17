@@ -20,7 +20,7 @@ uv run --no-sync python scripts/pipeline/stage_03_render.py --project working/te
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/template-release-smoke
 ```
 
-Stage 04 reads the detached project's Git index to bind the manuscript to the outputs. Follow the links from the [root README](../README.md), [documentation index](README.md), and [manuscript index](manuscript/README.md) to check navigation.
+When the exact Git objects and locked Python dependencies are already available, clone the pinned Template from that local public checkout and use `uv sync --offline --locked --no-dev`. Both render stages use `uv run --no-sync`. Keep the detached fixture checkout because Stage 04 reads its Git index to bind the manuscript to the outputs. Check navigation from the [root README](../README.md), [documentation index](README.md), [interface guide](api/README.md), and [manuscript index](manuscript/README.md).
 
 Under `"$verification_dir/project/template-release-smoke/output"`, open `pdf/template-release-smoke_combined.pdf` and `web/index.html`. Check for the abstract, fixture scope, local verification boundary, and the upstream publishing guide in the references. Read `reports/validation_report.json` and `reports/rendered_provenance.json` for the validation and source records.
 
