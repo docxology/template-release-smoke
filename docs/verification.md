@@ -1,6 +1,6 @@
 # Verify the manuscript locally
 
-Use Git, uv, Python 3.14 or newer, Pandoc, and XeLaTeX. Install the required TeX packages listed in the [template output guide](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/usage/output-formats.md). uv can provision Python with `uv python install 3.14`.
+Use Git, uv, Python 3.14 or newer, Pandoc, and XeLaTeX. Install the required TeX packages listed in the [Template setup guide](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/guides/startup-and-setup.md#install-missing-tools). uv can provision Python with `uv python install 3.14`.
 
 From a clean checkout of this repository, save its absolute path. Prepare the renderer in a fresh temporary directory:
 
@@ -20,7 +20,7 @@ uv run --no-sync python scripts/pipeline/stage_03_render.py --project working/te
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/template-release-smoke
 ```
 
-Stage 04 reads the detached project's Git index to bind the manuscript to the outputs. Follow the links from the [root README](../README.md), [documentation index](README.md), and [manuscript index](manuscript/README.md) to check navigation.
+When the exact Git objects and locked Python dependencies are already available, clone the pinned Template from that local public checkout and use `uv sync --offline --locked --no-dev`. Both render stages use `uv run --no-sync`. Render from the fixture's detached, committed Git HEAD so the run starts from a known revision. [Stage 04](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/scripts/pipeline/stage_04_validate.py#L69-L83) verifies the enabled outputs and writes a rendered provenance receipt that fingerprints the current source, configuration, and outputs together. The [Git index check](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/infrastructure/validation/publication/rendered_provenance.py#L352-L392) belongs to separate published-snapshot validation. Check navigation from the [root README](../README.md), [documentation index](README.md), [interface guide](api/README.md), and [manuscript index](manuscript/README.md).
 
 Under `"$verification_dir/project/template-release-smoke/output"`, open `pdf/template-release-smoke_combined.pdf` and `web/index.html`. Check for the abstract, fixture scope, local verification boundary, and the upstream publishing guide in the references. Read `reports/validation_report.json` and `reports/rendered_provenance.json` for the validation and source records.
 
