@@ -1,0 +1,6 @@
+[project]
+name = "compliance-template-release-smoke"
+version = "0.1.0"
+description = "Public integration fixture for the docxology/template release orchestrator. It provides a throwaway GitHub target for testing release creation and asset upload."
+requires-python = ">=3.11"
+dependencies = []
