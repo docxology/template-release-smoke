@@ -1,8 +1,9 @@
 paper:
-  title: "The Template Release Smoke Fixture"
-  subtitle: "Integration scope and local verification"
+  title: The Template Release Smoke Fixture
+  subtitle: Integration scope and local verification
+  version: 0.1.0
 authors:
-  - name: "docxology"
+- name: docxology
 render:
   formats:
     pdf: true
@@ -10,3 +11,12 @@ render:
     slides: false
     docx: false
     epub: false
+files:
+- 00_abstract.md
+- 01_fixture_scope.md
+- 02_verification_boundary.md
+- 99_references.md
+- preamble.md
+publication:
+  github_repository: docxology/template-release-smoke
+  repository_url: https://github.com/docxology/template-release-smoke
