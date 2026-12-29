@@ -1,4 +1,4 @@
-# Documentation index — compliance-template-release-smoke
+# Documentation index — template-release-smoke
 
 | Document | Purpose |
 | --- | --- |

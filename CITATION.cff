@@ -7,7 +7,7 @@ authors:
   family-names: Friedman
   affiliation: Active Inference Institute
   orcid: https://orcid.org/0000-0001-6232-9096
-repository-code: https://github.com/docxology/compliance-template-release-smoke
-url: https://github.com/docxology/compliance-template-release-smoke
-license: Apache-2.0
+repository-code: https://github.com/docxology/template-release-smoke
+url: https://github.com/docxology/template-release-smoke
+license: MIT
 version: 2026.12.29
