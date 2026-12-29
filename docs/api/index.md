@@ -1,4 +1,4 @@
-# API index — compliance-template-release-smoke
+# API index — template-release-smoke
 
 Generated-by-hand starting point; refine with the repository's real public API.
 
