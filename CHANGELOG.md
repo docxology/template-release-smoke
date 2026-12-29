@@ -8,6 +8,11 @@ All notable changes to `template-release-smoke` are documented here. The format 
 
 ## [2026.12.29] (planned)
 
+### Fixed
+
+- The `compliance-template-release-smoke` distribution now declares the MIT
+  license and links to its [source repository](https://github.com/docxology/template-release-smoke).
+
 ### Changed
 
 - Use calendar versions in the form `YYYY.MM.DD`, with an optional same-day revision. Earlier release identifiers remain unchanged.
